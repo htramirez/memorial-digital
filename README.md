@@ -15,4 +15,10 @@ Para validar a leitura dos nomes e a ordenação, execute `python -m unittest -v
 
 ## Atualizar vídeos
 
-Adicione ou substitua os arquivos `assets/1.mp4`, `assets/2.mp4` e `assets/3.mp4`. Os players usam esses caminhos fixos e os controles nativos do navegador; não é necessário editar HTML/JavaScript nem executar `python build.py` para os vídeos. Inclua os arquivos MP4 ao publicar o conteúdo da pasta `assets`.
+Adicione ou substitua os arquivos `assets/videos/1.mp4`, `assets/videos/2.mp4` e `assets/videos/3.mp4`. Os players usam esses caminhos fixos e os controles nativos do navegador; não é necessário editar HTML/JavaScript nem executar `python build.py` para os vídeos. Inclua a pasta `assets/videos` ao publicar.
+
+## Publicar no GitHub Pages
+
+1. Execute `python build.py` e publique o `index.html`, `styles.css`, `script.js` e toda a pasta `assets`, incluindo `photo-manifest.json` e `videos/`.
+2. No GitHub, abra **Settings → Pages**, escolha **Deploy from a branch**, selecione `main` e a pasta `/(root)`, e salve.
+3. O GitHub Pages serve os arquivos estáticos; Python não é necessário no site publicado. O `build.py` só é usado antes da publicação para atualizar o manifesto fotográfico. Os vídeos são arquivos estáticos referenciados diretamente, sem manifesto próprio.

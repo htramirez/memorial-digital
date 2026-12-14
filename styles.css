@@ -144,7 +144,7 @@ img { max-width: 100%; display: block; }
 .video-unavailable { margin: 10px 0 0; color: var(--terracotta); font-size: 12px; line-height: 1.6; }
 
 .farewell { position: relative; min-height: 620px; display: grid; place-items: center; overflow: hidden; color: var(--white); text-align: center; }
-.farewell-background { position: absolute; inset: 0; background: linear-gradient(rgba(13,36,26,.58),rgba(13,36,26,.78)), url('assets/farewell.jpg') center/cover no-repeat; }
+.farewell-background { position: absolute; inset: 0; background: linear-gradient(rgba(13,36,26,.58),rgba(13,36,26,.78)); }
 .farewell-content { position: relative; z-index: 2; max-width: 800px; padding: 80px 24px; }
 .farewell h2 { font-size: clamp(44px, 6vw, 78px); }
 .farewell-content > p:not(.section-kicker) { max-width: 600px; margin: 28px auto 32px; color: rgba(255,255,255,.78); line-height: 1.7; }
@@ -319,7 +319,7 @@ body { background: var(--old-lace); color: var(--charcoal); }
 .gallery-large { grid-row: span 2; }
 .videos { background: var(--old-lace); }
 .farewell { color: var(--old-lace); }
-.farewell-background { background-image: linear-gradient(rgba(36,35,33,.62),rgba(36,35,33,.84)), url('assets/farewell.jpg'); }
+.farewell-background { background-image: linear-gradient(rgba(36,35,33,.62),rgba(36,35,33,.84)); }
 .farewell .section-kicker { color: var(--moss); }
 .farewell h2 em { color: var(--moss); }
 .site-footer { background: var(--charcoal); color: var(--old-lace); }
